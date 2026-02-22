@@ -12,5 +12,3 @@ def get_puzzle10():
         if sieve[i]:
             sum+=i
     return sum
-
-print(get_puzzle10())
